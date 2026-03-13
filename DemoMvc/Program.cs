@@ -7,7 +7,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 builder.Services.AddScoped<IValidator<Contacto>, ContactoValidator>();
-
+//builder.Services.AddValidatorsFromAssemblyContaining<Program>();
 
 var app = builder.Build();
 
